@@ -1,0 +1,2 @@
+﻿model,total_records,normal_records,anomaly_records,anomaly_ratio
+isolation_forest,5027,4876,151,0.030038

@@ -1,0 +1,49 @@
+2026-07-06 16:05:07 | INFO | web_log_analysis | Pipeline started
+2026-07-06 16:05:07 | INFO | web_log_analysis | Input directory: D:\桌面\keshe\archive
+2026-07-06 16:05:07 | INFO | web_log_analysis | Output directory: D:\桌面\keshe\output
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\zscaler_proxy.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\cisco_umbrella_dns.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\aws_cloudtrail.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\okta_system_log.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\proofpoint_email.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\crowdstrike_network.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\crowdstrike_process.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Reading D:\桌面\keshe\archive\crowdstrike_registry.csv
+2026-07-06 16:05:07 | INFO | web_log_analysis | Loaded 8 datasets
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_access_proxy_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_dns_query_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_cloud_api_audit_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_identity_auth_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_email_url_security_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_endpoint_network_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_endpoint_process_log
+2026-07-06 16:05:07 | INFO | web_log_analysis | Cleaning dataset web_endpoint_registry_log
+2026-07-06 16:05:09 | INFO | web_log_analysis | IsolationForest anomaly detection completed
+2026-07-06 16:05:09 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_access_proxy_log_cleaned.csv
+2026-07-06 16:05:09 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_dns_query_log_cleaned.csv
+2026-07-06 16:05:09 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_cloud_api_audit_log_cleaned.csv
+2026-07-06 16:05:09 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_identity_auth_log_cleaned.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_email_url_security_log_cleaned.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_endpoint_network_log_cleaned.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_endpoint_process_log_cleaned.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote cleaned dataset D:\桌面\keshe\output\cleaned\web_endpoint_registry_log_cleaned.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\dataset_overview.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\data_quality_report.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\web_access_summary.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\numeric_descriptive_stats.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\traffic_by_hour.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\response_code_distribution.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\request_method_distribution.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\top_url_categories.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\top_hostnames.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\top_users.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\top_client_ips.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\duration_level_distribution.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\traffic_level_distribution.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\correlation_matrix.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\model_result.csv
+2026-07-06 16:05:10 | INFO | web_log_analysis | Wrote report D:\桌面\keshe\output\reports\model_summary.csv
+2026-07-06 16:05:11 | INFO | web_log_analysis | Generated 11 charts
+2026-07-06 16:05:11 | INFO | web_log_analysis | Wrote chart index D:\桌面\keshe\output\reports\charts_index.csv
+2026-07-06 16:05:11 | INFO | web_log_analysis | Wrote json D:\桌面\keshe\output\reports\run_summary.json
+2026-07-06 16:05:11 | INFO | web_log_analysis | Pipeline completed in 4.699 seconds

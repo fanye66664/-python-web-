@@ -1,0 +1,12 @@
+﻿chart,path,description
+traffic_trend_by_hour,D:\桌面\keshe\output\charts\traffic_trend_by_hour.png,Hourly web request trend
+response_code_distribution,D:\桌面\keshe\output\charts\response_code_distribution.png,Response code distribution
+request_method_distribution,D:\桌面\keshe\output\charts\request_method_distribution.png,Request method distribution
+top_url_categories,D:\桌面\keshe\output\charts\top_url_categories.png,Top URL categories
+top_hostnames,D:\桌面\keshe\output\charts\top_hostnames.png,Top hostnames
+top_users,D:\桌面\keshe\output\charts\top_users.png,Top users
+top_client_ips,D:\桌面\keshe\output\charts\top_client_ips.png,Top client IPs
+duration_distribution,D:\桌面\keshe\output\charts\duration_distribution.png,Request duration distribution
+traffic_size_boxplot,D:\桌面\keshe\output\charts\traffic_size_boxplot.png,Request and response size distribution
+correlation_heatmap,D:\桌面\keshe\output\charts\correlation_heatmap.png,Correlation matrix of numeric features
+anomaly_detection_result,D:\桌面\keshe\output\charts\anomaly_detection_result.png,Clustering-based anomaly detection result

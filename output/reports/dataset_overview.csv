@@ -1,0 +1,9 @@
+﻿dataset,source_file,description,raw_rows,raw_columns,cleaned_rows,cleaned_columns,duplicate_rows_removed,missing_cells,file_size_mb
+web_access_proxy_log,zscaler_proxy.csv,Core web access proxy log,5027,31,5027,46,0,20090,2.065
+web_dns_query_log,cisco_umbrella_dns.csv,Web DNS query log,5057,18,5057,20,0,15156,0.947
+web_cloud_api_audit_log,aws_cloudtrail.csv,Cloud API audit log,5048,44,5048,46,0,97648,2.223
+web_identity_auth_log,okta_system_log.csv,Web identity authentication log,5027,44,5027,46,0,24301,3.122
+web_email_url_security_log,proofpoint_email.csv,Email URL security log,5005,36,5005,38,0,40032,2.68
+web_endpoint_network_log,crowdstrike_network.csv,Endpoint network connection log,5019,19,5019,21,0,10000,1.48
+web_endpoint_process_log,crowdstrike_process.csv,Endpoint process behavior log,5016,25,5016,27,0,15016,2.613
+web_endpoint_registry_log,crowdstrike_registry.csv,Endpoint registry change log,5004,15,5004,17,0,11945,1.539

@@ -1,0 +1,105 @@
+{
+  "status": "success",
+  "started_at": "2026-07-06T16:05:07",
+  "finished_at": "2026-07-06T16:05:11",
+  "duration_seconds": 4.699,
+  "input_dir": "D:\\桌面\\keshe\\archive",
+  "output_dir": "D:\\桌面\\keshe\\output",
+  "dataset_count": 8,
+  "cleaned_files": {
+    "web_access_proxy_log": "D:\\桌面\\keshe\\output\\cleaned\\web_access_proxy_log_cleaned.csv",
+    "web_dns_query_log": "D:\\桌面\\keshe\\output\\cleaned\\web_dns_query_log_cleaned.csv",
+    "web_cloud_api_audit_log": "D:\\桌面\\keshe\\output\\cleaned\\web_cloud_api_audit_log_cleaned.csv",
+    "web_identity_auth_log": "D:\\桌面\\keshe\\output\\cleaned\\web_identity_auth_log_cleaned.csv",
+    "web_email_url_security_log": "D:\\桌面\\keshe\\output\\cleaned\\web_email_url_security_log_cleaned.csv",
+    "web_endpoint_network_log": "D:\\桌面\\keshe\\output\\cleaned\\web_endpoint_network_log_cleaned.csv",
+    "web_endpoint_process_log": "D:\\桌面\\keshe\\output\\cleaned\\web_endpoint_process_log_cleaned.csv",
+    "web_endpoint_registry_log": "D:\\桌面\\keshe\\output\\cleaned\\web_endpoint_registry_log_cleaned.csv"
+  },
+  "report_files": {
+    "dataset_overview": "D:\\桌面\\keshe\\output\\reports\\dataset_overview.csv",
+    "data_quality_report": "D:\\桌面\\keshe\\output\\reports\\data_quality_report.csv",
+    "web_access_summary": "D:\\桌面\\keshe\\output\\reports\\web_access_summary.csv",
+    "numeric_descriptive_stats": "D:\\桌面\\keshe\\output\\reports\\numeric_descriptive_stats.csv",
+    "traffic_by_hour": "D:\\桌面\\keshe\\output\\reports\\traffic_by_hour.csv",
+    "response_code_distribution": "D:\\桌面\\keshe\\output\\reports\\response_code_distribution.csv",
+    "request_method_distribution": "D:\\桌面\\keshe\\output\\reports\\request_method_distribution.csv",
+    "top_url_categories": "D:\\桌面\\keshe\\output\\reports\\top_url_categories.csv",
+    "top_hostnames": "D:\\桌面\\keshe\\output\\reports\\top_hostnames.csv",
+    "top_users": "D:\\桌面\\keshe\\output\\reports\\top_users.csv",
+    "top_client_ips": "D:\\桌面\\keshe\\output\\reports\\top_client_ips.csv",
+    "duration_level_distribution": "D:\\桌面\\keshe\\output\\reports\\duration_level_distribution.csv",
+    "traffic_level_distribution": "D:\\桌面\\keshe\\output\\reports\\traffic_level_distribution.csv",
+    "correlation_matrix": "D:\\桌面\\keshe\\output\\reports\\correlation_matrix.csv",
+    "model_result": "D:\\桌面\\keshe\\output\\reports\\model_result.csv",
+    "model_summary": "D:\\桌面\\keshe\\output\\reports\\model_summary.csv"
+  },
+  "chart_index": "D:\\桌面\\keshe\\output\\reports\\charts_index.csv",
+  "chart_count": 11,
+  "charts": [
+    {
+      "chart": "traffic_trend_by_hour",
+      "path": "D:\\桌面\\keshe\\output\\charts\\traffic_trend_by_hour.png",
+      "description": "Hourly web request trend"
+    },
+    {
+      "chart": "response_code_distribution",
+      "path": "D:\\桌面\\keshe\\output\\charts\\response_code_distribution.png",
+      "description": "Response code distribution"
+    },
+    {
+      "chart": "request_method_distribution",
+      "path": "D:\\桌面\\keshe\\output\\charts\\request_method_distribution.png",
+      "description": "Request method distribution"
+    },
+    {
+      "chart": "top_url_categories",
+      "path": "D:\\桌面\\keshe\\output\\charts\\top_url_categories.png",
+      "description": "Top URL categories"
+    },
+    {
+      "chart": "top_hostnames",
+      "path": "D:\\桌面\\keshe\\output\\charts\\top_hostnames.png",
+      "description": "Top hostnames"
+    },
+    {
+      "chart": "top_users",
+      "path": "D:\\桌面\\keshe\\output\\charts\\top_users.png",
+      "description": "Top users"
+    },
+    {
+      "chart": "top_client_ips",
+      "path": "D:\\桌面\\keshe\\output\\charts\\top_client_ips.png",
+      "description": "Top client IPs"
+    },
+    {
+      "chart": "duration_distribution",
+      "path": "D:\\桌面\\keshe\\output\\charts\\duration_distribution.png",
+      "description": "Request duration distribution"
+    },
+    {
+      "chart": "traffic_size_boxplot",
+      "path": "D:\\桌面\\keshe\\output\\charts\\traffic_size_boxplot.png",
+      "description": "Request and response size distribution"
+    },
+    {
+      "chart": "correlation_heatmap",
+      "path": "D:\\桌面\\keshe\\output\\charts\\correlation_heatmap.png",
+      "description": "Correlation matrix of numeric features"
+    },
+    {
+      "chart": "anomaly_detection_result",
+      "path": "D:\\桌面\\keshe\\output\\charts\\anomaly_detection_result.png",
+      "description": "Clustering-based anomaly detection result"
+    }
+  ],
+  "core_dataset": "web_access_proxy_log",
+  "core_records": 5027,
+  "model": {
+    "model": "isolation_forest",
+    "total_records": 5027,
+    "normal_records": 4876,
+    "anomaly_records": 151,
+    "anomaly_ratio": 0.030038
+  }
+}
